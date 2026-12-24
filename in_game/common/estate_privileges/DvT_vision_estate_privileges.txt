@@ -29,7 +29,12 @@ vision_estate_anemo = {
 		has_estate_privilege = estate_privilege:vision_estate_base
 	}
 	allow = {
-		any_character = { has_trait = DvT_anemo_trait }
+		any_character = {
+			OR = {
+				has_trait = DvT_anemo_trait
+				has_trait = DvT_windtrace_trait
+			}
+		}
 	}
 	can_revoke = {
 		
@@ -44,7 +49,7 @@ vision_estate_anemo = {
 		army_movement_speed = 0.2
 	}
 	country_modifier = {
-		potential_trigger = { any_character = { DvT_is_Anemo_Archon = yes } }
+		potential_trigger = { any_character = { has_trait = DvT_windtrace_trait } }
 
 		global_monthly_development = 0.001
 		trade_efficiency = large_trade_efficiency_bonus
@@ -58,7 +63,12 @@ vision_estate_geo = {
 		has_estate_privilege = estate_privilege:vision_estate_base
 	}
 	allow = {
-		any_character = { has_trait = DvT_geo_trait }
+		any_character = {
+			OR = {
+				has_trait = DvT_geo_trait
+				has_trait = DvT_planetbefall_trait
+			}
+		}
 	}
 	can_revoke = {
 		
@@ -74,7 +84,7 @@ vision_estate_geo = {
 		global_defensive = 0.1
 	}
 	country_modifier = {
-		potential_trigger = { any_character = { DvT_is_Geo_Archon = yes } }
+		potential_trigger = { any_character = { has_trait = DvT_planetbefall_trait } }
 
 		global_build_buildings_cost = -0.1
 		global_construction_speed = 0.1
@@ -89,7 +99,12 @@ vision_estate_electro = {
 		has_estate_privilege = estate_privilege:vision_estate_base
 	}
 	allow = {
-		any_character = { has_trait = DvT_electro_trait }
+		any_character = {
+			OR = {
+				has_trait = DvT_electro_trait
+				has_trait = DvT_light_trait
+			}
+		}
 	}
 	can_revoke = {
 		
@@ -106,7 +121,7 @@ vision_estate_electro = {
 		army_artillery_power = 0.1
 	}
 	country_modifier = {
-		potential_trigger = { any_character = { DvT_is_Electro_Archon = yes } }
+		potential_trigger = { any_character = { has_trait = DvT_light_trait } }
 
 		global_max_control = 0.02
 		diplomatic_reputation = 1
@@ -122,7 +137,12 @@ vision_estate_dendro = {
 		has_estate_privilege = estate_privilege:vision_estate_base
 	}
 	allow = {
-		any_character = { has_trait = DvT_dendro_trait }
+		any_character = {
+			OR = {
+				has_trait = DvT_dendro_trait
+				has_trait = DvT_wisdomvine_trait
+			}
+		}
 	}
 	can_revoke = {
 		
@@ -137,7 +157,7 @@ vision_estate_dendro = {
 		siege_ability = 0.1
 	}
 	country_modifier = {
-		potential_trigger = { any_character = { DvT_is_Dendro_Archon = yes } }
+		potential_trigger = { any_character = { has_trait = DvT_wisdomvine_trait } }
 
 		trade_efficiency = large_trade_efficiency_bonus
 		global_integration_speed_modifier = 0.1
@@ -151,7 +171,13 @@ vision_estate_hydro = {
 		has_estate_privilege = estate_privilege:vision_estate_base
 	}
 	allow = {
-		any_character = { has_trait = DvT_hydro_trait }
+		any_character = {
+			OR = {
+				has_trait = DvT_hydro_trait
+				has_trait = DvT_vaguelette_trait
+				has_trait = DvT_sourcewater_trait
+			}
+		}
 	}
 	can_revoke = {
 		
@@ -171,8 +197,8 @@ vision_estate_hydro = {
 		potential_trigger = {
 			any_character = {
 				OR = {
-					DvT_is_Hydro_Archon = yes
-					DvT_is_Hydro_Sovereign = yes
+					has_trait = DvT_vaguelette_trait
+					has_trait = DvT_sourcewater_trait
 				}
 			}
 		}
@@ -191,7 +217,12 @@ vision_estate_pyro = {
 		has_estate_privilege = estate_privilege:vision_estate_base
 	}
 	allow = {
-		any_character = { has_trait = DvT_pyro_trait }
+		any_character = {
+			OR = {
+				has_trait = DvT_pyro_trait
+				has_trait = DvT_solflare_trait
+			}
+		}
 	}
 	can_revoke = {
 		
@@ -211,7 +242,7 @@ vision_estate_pyro = {
 		navy_heavy_ship_power = 0.1
 	}
 	country_modifier = {
-		potential_trigger = { any_character = { DvT_is_Pyro_Archon = yes } }
+		potential_trigger = { any_character = { has_trait = DvT_solflare_trait } }
 
 		research_speed_modifier = 0.1
 		army_infantry_power = 0.1
@@ -230,7 +261,12 @@ vision_estate_cryo = {
 		has_estate_privilege = estate_privilege:vision_estate_base
 	}
 	allow = {
-		any_character = { has_trait = DvT_cryo_trait }
+		any_character = {
+			OR = {
+				has_trait = DvT_cryo_trait
+				has_trait = DvT_palestar_trait
+			}
+		}
 	}
 	can_revoke = {
 		
@@ -246,7 +282,7 @@ vision_estate_cryo = {
 		naval_unit_attrition = -0.1
 	}
 	country_modifier = {
-		potential_trigger = { any_character = { DvT_is_Cryo_Archon = yes } }
+		potential_trigger = { any_character = { has_trait = DvT_palestar_trait } }
 
 		global_devastation_recovery = 0.005
 		global_prosperity_growth = 0.001

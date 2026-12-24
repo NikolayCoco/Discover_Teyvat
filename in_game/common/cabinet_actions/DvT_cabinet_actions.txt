@@ -8,15 +8,16 @@
 		num_locations > 0
 		any_cabinet_character = {
 			OR = {
-				DvT_is_Anemo_Archon = yes
-				DvT_is_Geo_Archon = yes
-				DvT_is_Electro_Archon = yes
-				DvT_is_Dendro_Archon = yes
-				DvT_is_Hydro_Archon = yes
-				DvT_is_Hydro_Sovereign = yes
-				DvT_is_Pyro_Archon = yes
-				DvT_is_Luno_Godness = yes
-				DvT_is_Cryo_Archon = yes
+				has_trait = DvT_windtrace_trait
+				has_trait = DvT_planetbefall_trait
+				has_trait = DvT_light_trait
+				has_trait = DvT_wisdomvine_trait
+				has_trait = DvT_vaguelette_trait
+				has_trait = DvT_sourcewater_trait
+				has_trait = DvT_solflare_trait
+				has_trait = DvT_welkinmoon_trait
+				has_trait = DvT_palestar_trait
+				has_trait = DvT_all_trait
 			}
 			modifier:is_head_of_cabinet = yes
 		}
@@ -25,15 +26,16 @@
 	allow = {
 		any_cabinet_character = {
 			OR = {
-				DvT_is_Anemo_Archon = yes
-				DvT_is_Geo_Archon = yes
-				DvT_is_Electro_Archon = yes
-				DvT_is_Dendro_Archon = yes
-				DvT_is_Hydro_Archon = yes
-				DvT_is_Hydro_Sovereign = yes
-				DvT_is_Pyro_Archon = yes
-				DvT_is_Luno_Godness = yes
-				DvT_is_Cryo_Archon = yes
+				has_trait = DvT_windtrace_trait
+				has_trait = DvT_planetbefall_trait
+				has_trait = DvT_light_trait
+				has_trait = DvT_wisdomvine_trait
+				has_trait = DvT_vaguelette_trait
+				has_trait = DvT_sourcewater_trait
+				has_trait = DvT_solflare_trait
+				has_trait = DvT_welkinmoon_trait
+				has_trait = DvT_palestar_trait
+				has_trait = DvT_all_trait
 			}
 			modifier:is_head_of_cabinet = yes
 		}

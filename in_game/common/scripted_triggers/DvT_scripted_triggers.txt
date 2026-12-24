@@ -23,6 +23,15 @@ DvT_2D_portrait_trigger = {
         has_trait = DvT_hydro_trait
         has_trait = DvT_pyro_trait
         has_trait = DvT_cryo_trait
+        has_trait = DvT_windtrace_trait
+        has_trait = DvT_planetbefall_trait
+        has_trait = DvT_light_trait
+        has_trait = DvT_wisdomvine_trait
+        has_trait = DvT_vaguelette_trait
+        has_trait = DvT_sourcewater_trait
+        has_trait = DvT_solflare_trait
+        has_trait = DvT_welkinmoon_trait
+        has_trait = DvT_palestar_trait
         has_trait = DvT_all_trait
         has_trait = DvT_Mondstadt_trait
         has_trait = DvT_Liyue_trait
@@ -71,16 +80,16 @@ DvT_CI_Outfit_allow = {
         }
     }
 }
-DvT_is_Anemo_Archon = { custom_tooltip = { text = DvT_is_Anemo_Archon_text has_trait = DvT_wendi_01_trait_leader } }
-DvT_is_Geo_Archon = { custom_tooltip = { text = DvT_is_Geo_Archon_text has_trait = DvT_zhongli_01_trait_leader } }
-DvT_is_Electro_Archon = { custom_tooltip = { text = DvT_is_Electro_Archon_text has_trait = DvT_leishen_01_trait_leader } }
-DvT_is_Dendro_Archon = { custom_tooltip = { text = DvT_is_Dendro_Archon_text has_trait = DvT_naxida_01_trait_leader } }
-DvT_is_Hydro_Archon = { custom_tooltip = { text = DvT_is_Hydro_Archon_text has_trait = DvT_funingna_01_trait_leader } }
-DvT_is_Hydro_Sovereign = { custom_tooltip = { text = DvT_is_Hydro_Sovereign_text has_trait = DvT_nawei_01_trait_leader } }
-DvT_is_Pyro_Archon = { custom_tooltip = { text = DvT_is_Pyro_Archon_text has_trait = DvT_maweika_01_trait_leader } }
-DvT_is_Luno_Godness = { custom_tooltip = { text = DvT_is_Luno_Godness_text has_trait = DvT_columbina_01_trait_leader } }
-DvT_is_Cryo_Archon = { custom_tooltip = { text = DvT_is_Cryo_Archon_text has_trait = DvT_anastasya_01_trait_leader } }
-DvT_is_Other_Archon = { custom_tooltip = { text = DvT_is_Other_Archon_text OR = { has_trait = DvT_kong_01_trait_leader has_trait = DvT_ying_01_trait_leader } } }
+#DvT_is_Anemo_Archon = { custom_tooltip = { text = DvT_is_Anemo_Archon_text has_trait = DvT_windtrace_trait } }
+#DvT_is_Geo_Archon = { custom_tooltip = { text = DvT_is_Geo_Archon_text has_trait = DvT_planetbefall_trait } }
+#DvT_is_Electro_Archon = { custom_tooltip = { text = DvT_is_Electro_Archon_text has_trait = DvT_light_trait } }
+#DvT_is_Dendro_Archon = { custom_tooltip = { text = DvT_is_Dendro_Archon_text has_trait = DvT_wisdomvine_trait } }
+#DvT_is_Hydro_Archon = { custom_tooltip = { text = DvT_is_Hydro_Archon_text has_trait = DvT_vaguelette_trait } }
+#DvT_is_Hydro_Sovereign = { custom_tooltip = { text = DvT_is_Hydro_Sovereign_text has_trait = DvT_sourcewater_trait } }
+#DvT_is_Pyro_Archon = { custom_tooltip = { text = DvT_is_Pyro_Archon_text has_trait = DvT_solflare_trait } }
+#DvT_is_Luno_Godness = { custom_tooltip = { text = DvT_is_Luno_Godness_text has_trait = DvT_welkinmoon_trait } }
+#DvT_is_Cryo_Archon = { custom_tooltip = { text = DvT_is_Cryo_Archon_text has_trait = DvT_palestar_trait } }
+#DvT_is_Other_Archon = { custom_tooltip = { text = DvT_is_Other_Archon_text has_trait = DvT_all_trait } }
 DvT_exist_character = {
     custom_tooltip = {
         text = DvT_exist_character_tooltip
