@@ -194,6 +194,14 @@ DvT_exist_character = {
             NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_ying_01_trait_leader } }
             NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_ailuoyi_01_trait_leader } }
             NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_skirk_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_bulunni_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_columbina_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_faerjia_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_linnea_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_luoen_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_nike_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_yeluoya_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_zibai_01_trait_leader } }
         }
     }
 }
