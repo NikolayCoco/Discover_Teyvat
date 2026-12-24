@@ -116,6 +116,98 @@ texticon = {
 		fontsize = 16
 	}
 }
+# 虚狩元素
+texticon = {
+	icon = windtrace
+	iconsize = {
+		texture = "gfx/interface/icons/text/DvT_windtrace.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = planetbefall
+	iconsize = {
+		texture = "gfx/interface/icons/text/DvT_planetbefall.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = light
+	iconsize = {
+		texture = "gfx/interface/icons/text/DvT_light.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = wisdomvine
+	iconsize = {
+		texture = "gfx/interface/icons/text/DvT_wisdomvine.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = vaguelette
+	iconsize = {
+		texture = "gfx/interface/icons/text/DvT_vaguelette.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = sourcewater
+	iconsize = {
+		texture = "gfx/interface/icons/text/DvT_sourcewater.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = solflare
+	iconsize = {
+		texture = "gfx/interface/icons/text/DvT_solflare.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = welkinmoon
+	iconsize = {
+		texture = "gfx/interface/icons/text/DvT_welkinmoon.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+texticon = {
+	icon = palestar
+	iconsize = {
+		texture = "gfx/interface/icons/text/DvT_palestar.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
+# 光界力
+texticon = {
+	icon = lightrealm
+	iconsize = {
+		texture = "gfx/interface/icons/text/DvT_lightrealm.dds"
+		size = { 16 16 }
+		offset = { 0 2 }
+		fontsize = 16
+	}
+}
 # 国家
 texticon = {
 	icon = Mondstadt
