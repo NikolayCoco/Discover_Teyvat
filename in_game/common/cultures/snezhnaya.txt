@@ -30,3 +30,139 @@ fatui_culture = { # 愚人众
 		teyvat_group
 	}
 }
+
+sretomorozsk_culture = { # 凝露镇
+	language = russian_dialect
+	
+	color = DvT_cryo_color
+	
+	tags = { teyvat_gfx russian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
+	
+	opinions = {
+	}
+	culture_groups = {
+        snezhnaya_group
+        russian_group
+		slavic_group
+		teyvat_group
+	}
+}
+
+svetloledovka_culture = { # 彩冰镇
+	language = russian_dialect
+	
+	color = DvT_cryo_color
+	
+	tags = { teyvat_gfx russian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
+	
+	opinions = {
+	}
+	culture_groups = {
+        snezhnaya_group
+        russian_group
+		slavic_group
+		teyvat_group
+	}
+}
+
+flamefeather_valley_culture = { # 焰羽谷
+	language = russian_dialect
+	
+	color = DvT_cryo_color
+	
+	tags = { teyvat_gfx russian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
+	
+	opinions = {
+	}
+	culture_groups = {
+        snezhnaya_group
+        russian_group
+		slavic_group
+		teyvat_group
+	}
+}
+
+morepesok_culture = { # 海屑镇
+	language = russian_dialect
+	
+	color = DvT_cryo_color
+	
+	tags = { teyvat_gfx russian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
+	
+	opinions = {
+	}
+	culture_groups = {
+        snezhnaya_group
+        russian_group
+		slavic_group
+		teyvat_group
+	}
+}
+
+port_belovodye_culture = { # 贝洛沃迪港
+	language = russian_dialect
+	
+	color = DvT_cryo_color
+	
+	tags = { teyvat_gfx russian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
+	
+	opinions = {
+	}
+	culture_groups = {
+        snezhnaya_group
+        russian_group
+		slavic_group
+		teyvat_group
+	}
+}
+
+novokitezhgrad_culture = { # 新基捷
+	language = russian_dialect
+	
+	color = DvT_cryo_color
+	
+	tags = { teyvat_gfx russian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
+	
+	opinions = {
+	}
+	culture_groups = {
+        snezhnaya_group
+        russian_group
+		slavic_group
+		teyvat_group
+	}
+}
+
+old_kitezhgrad_culture = { # 旧基捷
+	language = russian_dialect
+	
+	color = DvT_cryo_color
+	
+	tags = { teyvat_gfx russian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
+	
+	opinions = {
+	}
+	culture_groups = {
+        snezhnaya_group
+        russian_group
+		slavic_group
+		teyvat_group
+	}
+}
+
+teplo_oasis_culture = { # 特普洛
+	language = russian_dialect
+	
+	color = DvT_cryo_color
+	
+	tags = { teyvat_gfx russian_gfx east_slavic_gfx slavic_gfx eastern_european_gfx european_gfx }
+	
+	opinions = {
+	}
+	culture_groups = {
+        snezhnaya_group
+        russian_group
+		slavic_group
+		teyvat_group
+	}
+}
