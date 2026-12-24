@@ -16,7 +16,7 @@
 
     location_potential = {  } # <trigger> can the building be built in the location (root = location) (think of this as a "visible" check)
 
-    country_potential = { is_ai = no } # <trigger> can the building be built by the country (root = country) (think of this as a "visible" check)
+    country_potential = {  } # <trigger> can the building be built by the country (root = country) (think of this as a "visible" check)
 
     expensive = yes
     #price = 300
@@ -25,9 +25,10 @@
     # in_empty = owned # <empty/owned/any> empty = can build in non-owned locations only; owned = can build in owned locations only; any = can build anywhere
 
 	allow = {
+        scope:actor = { is_ai = no }
         OR = {
             is_capital = yes
-            owner = {
+            scope:actor = {
                 any_owned_location = {
                     is_capital = yes
                     has_building = building_type:DvT_adventurer_guild_building
@@ -64,9 +65,11 @@
         owner = { 
             OR = {
                 NOT = {
-                    is_ai = no
-                    any_overlord_or_above = {
+                    OR = {
                         is_ai = no
+                        any_overlord_or_above = {
+                            is_ai = no
+                        }
                     }
                 }
                 NOT = {
