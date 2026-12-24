@@ -146,6 +146,42 @@
 			}
 		}
 	}
+	aluoxia_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = DvTprops_1
+				template = aluoxia_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				DvT_2D_portrait_trigger = yes
+				has_trait = DvT_aluoxia_01_trait
+			}
+		}
+	}
+	anastasya_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = DvTprops_1
+				template = anastasya_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				DvT_2D_portrait_trigger = yes
+				has_trait = DvT_anastasya_01_trait
+			}
+		}
+	}
 	anbo_01 = {
 		dna_modifiers = {
 			accessory = {
@@ -161,6 +197,24 @@
 				add = 255
 				DvT_2D_portrait_trigger = yes
 				has_trait = DvT_anbo_01_trait
+			}
+		}
+	}
+	aodaita_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = DvTprops_1
+				template = aodaita_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				DvT_2D_portrait_trigger = yes
+				has_trait = DvT_aodaita_01_trait
 			}
 		}
 	}
@@ -359,6 +413,24 @@
 				add = 255
 				DvT_2D_portrait_trigger = yes
 				has_trait = DvT_columbina_01_trait
+			}
+		}
+	}
+	danika_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = DvTprops_1
+				template = danika_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				DvT_2D_portrait_trigger = yes
+				has_trait = DvT_danika_01_trait
 			}
 		}
 	}
@@ -1424,6 +1496,24 @@
 			}
 		}
 	}
+	mitiya_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = DvTprops_1
+				template = mitiya_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				DvT_2D_portrait_trigger = yes
+				has_trait = DvT_mitiya_01_trait
+			}
+		}
+	}
 	mona_01 = {
 		dna_modifiers = {
 			accessory = {
@@ -1856,12 +1946,12 @@
 			}
 		}
 	}
-	sangduonie_01 = {
+	sagnduonie_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = DvTprops_1
-				template = sangduonie_01
+				template = sagnduonie_01
 				value = 0.5
 			}
 		}
@@ -1870,7 +1960,7 @@
 			modifier = {
 				add = 255
 				DvT_2D_portrait_trigger = yes
-				has_trait = DvT_sangduonie_01_trait
+				has_trait = DvT_sagnduonie_01_trait
 			}
 		}
 	}
@@ -1907,6 +1997,24 @@
 				add = 255
 				DvT_2D_portrait_trigger = yes
 				has_trait = DvT_saisuosi_01_trait
+			}
+		}
+	}
+	sangduonie_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = DvTprops_1
+				template = sangduonie_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				DvT_2D_portrait_trigger = yes
+				has_trait = DvT_sangduonie_01_trait
 			}
 		}
 	}
@@ -2054,6 +2162,24 @@
 			}
 		}
 	}
+	walieli_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = DvTprops_1
+				template = walieli_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				DvT_2D_portrait_trigger = yes
+				has_trait = DvT_walieli_01_trait
+			}
+		}
+	}
 	wanye_01 = {
 		dna_modifiers = {
 			accessory = {
@@ -2072,6 +2198,24 @@
 			}
 		}
 	}
+	weisina_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = DvTprops_1
+				template = weisina_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				DvT_2D_portrait_trigger = yes
+				has_trait = DvT_weisina_01_trait
+			}
+		}
+	}
 	wendi_01 = {
 		dna_modifiers = {
 			accessory = {
@@ -2087,6 +2231,24 @@
 				add = 255
 				DvT_2D_portrait_trigger = yes
 				has_trait = DvT_wendi_01_trait
+			}
+		}
+	}
+	woyanisha_01 = {
+		dna_modifiers = {
+			accessory = {
+				mode = replace
+				gene = DvTprops_1
+				template = woyanisha_01
+				value = 0.5
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 255
+				DvT_2D_portrait_trigger = yes
+				has_trait = DvT_woyanisha_01_trait
 			}
 		}
 	}

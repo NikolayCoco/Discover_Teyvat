@@ -144,6 +144,42 @@ entity = {
 }
 
 pdxmesh = {
+	name = "aluoxia_01_mesh"
+	file = "hm_prophet.mesh"
+	scale = 0.8
+	meshsettings = {
+		name = "prophet_shieldShape"
+		index = 0
+		texture_diffuse = "aluoxia_01_diffuse.dds"
+		texture_specular = "aluoxia_01_diffuse.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/hmportrait.shader"
+	}
+}
+entity = {
+	name = "aluoxia_01_entity"
+	pdxmesh = "aluoxia_01_mesh"
+}
+
+pdxmesh = {
+	name = "anastasya_01_mesh"
+	file = "hm_prophet.mesh"
+	scale = 0.8
+	meshsettings = {
+		name = "prophet_shieldShape"
+		index = 0
+		texture_diffuse = "anastasya_01_diffuse.dds"
+		texture_specular = "anastasya_01_diffuse.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/hmportrait.shader"
+	}
+}
+entity = {
+	name = "anastasya_01_entity"
+	pdxmesh = "anastasya_01_mesh"
+}
+
+pdxmesh = {
 	name = "anbo_01_mesh"
 	file = "hm_prophet.mesh"
 	scale = 0.8
@@ -159,6 +195,24 @@ pdxmesh = {
 entity = {
 	name = "anbo_01_entity"
 	pdxmesh = "anbo_01_mesh"
+}
+
+pdxmesh = {
+	name = "aodaita_01_mesh"
+	file = "hm_prophet.mesh"
+	scale = 0.8
+	meshsettings = {
+		name = "prophet_shieldShape"
+		index = 0
+		texture_diffuse = "aodaita_01_diffuse.dds"
+		texture_specular = "aodaita_01_diffuse.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/hmportrait.shader"
+	}
+}
+entity = {
+	name = "aodaita_01_entity"
+	pdxmesh = "aodaita_01_mesh"
 }
 
 pdxmesh = {
@@ -357,6 +411,24 @@ pdxmesh = {
 entity = {
 	name = "columbina_01_entity"
 	pdxmesh = "columbina_01_mesh"
+}
+
+pdxmesh = {
+	name = "danika_01_mesh"
+	file = "hm_prophet.mesh"
+	scale = 0.8
+	meshsettings = {
+		name = "prophet_shieldShape"
+		index = 0
+		texture_diffuse = "danika_01_diffuse.dds"
+		texture_specular = "danika_01_diffuse.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/hmportrait.shader"
+	}
+}
+entity = {
+	name = "danika_01_entity"
+	pdxmesh = "danika_01_mesh"
 }
 
 pdxmesh = {
@@ -1422,6 +1494,24 @@ entity = {
 }
 
 pdxmesh = {
+	name = "mitiya_01_mesh"
+	file = "hm_prophet.mesh"
+	scale = 0.8
+	meshsettings = {
+		name = "prophet_shieldShape"
+		index = 0
+		texture_diffuse = "mitiya_01_diffuse.dds"
+		texture_specular = "mitiya_01_diffuse.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/hmportrait.shader"
+	}
+}
+entity = {
+	name = "mitiya_01_entity"
+	pdxmesh = "mitiya_01_mesh"
+}
+
+pdxmesh = {
 	name = "mona_01_mesh"
 	file = "hm_prophet.mesh"
 	scale = 0.8
@@ -1854,21 +1944,21 @@ entity = {
 }
 
 pdxmesh = {
-	name = "sangduonie_01_mesh"
+	name = "sagnduonie_01_mesh"
 	file = "hm_prophet.mesh"
 	scale = 0.8
 	meshsettings = {
 		name = "prophet_shieldShape"
 		index = 0
-		texture_diffuse = "sangduonie_01_diffuse.dds"
-		texture_specular = "sangduonie_01_diffuse.dds"
+		texture_diffuse = "sagnduonie_01_diffuse.dds"
+		texture_specular = "sagnduonie_01_diffuse.dds"
 		shader = "portrait_attachment_alpha_to_coverage"
 		shader_file = "gfx/hmportrait.shader"
 	}
 }
 entity = {
-	name = "sangduonie_01_entity"
-	pdxmesh = "sangduonie_01_mesh"
+	name = "sagnduonie_01_entity"
+	pdxmesh = "sagnduonie_01_mesh"
 }
 
 pdxmesh = {
@@ -1905,6 +1995,24 @@ pdxmesh = {
 entity = {
 	name = "saisuosi_01_entity"
 	pdxmesh = "saisuosi_01_mesh"
+}
+
+pdxmesh = {
+	name = "sangduonie_01_mesh"
+	file = "hm_prophet.mesh"
+	scale = 0.8
+	meshsettings = {
+		name = "prophet_shieldShape"
+		index = 0
+		texture_diffuse = "sangduonie_01_diffuse.dds"
+		texture_specular = "sangduonie_01_diffuse.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/hmportrait.shader"
+	}
+}
+entity = {
+	name = "sangduonie_01_entity"
+	pdxmesh = "sangduonie_01_mesh"
 }
 
 pdxmesh = {
@@ -2052,6 +2160,24 @@ entity = {
 }
 
 pdxmesh = {
+	name = "walieli_01_mesh"
+	file = "hm_prophet.mesh"
+	scale = 0.8
+	meshsettings = {
+		name = "prophet_shieldShape"
+		index = 0
+		texture_diffuse = "walieli_01_diffuse.dds"
+		texture_specular = "walieli_01_diffuse.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/hmportrait.shader"
+	}
+}
+entity = {
+	name = "walieli_01_entity"
+	pdxmesh = "walieli_01_mesh"
+}
+
+pdxmesh = {
 	name = "wanye_01_mesh"
 	file = "hm_prophet.mesh"
 	scale = 0.8
@@ -2070,6 +2196,24 @@ entity = {
 }
 
 pdxmesh = {
+	name = "weisina_01_mesh"
+	file = "hm_prophet.mesh"
+	scale = 0.8
+	meshsettings = {
+		name = "prophet_shieldShape"
+		index = 0
+		texture_diffuse = "weisina_01_diffuse.dds"
+		texture_specular = "weisina_01_diffuse.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/hmportrait.shader"
+	}
+}
+entity = {
+	name = "weisina_01_entity"
+	pdxmesh = "weisina_01_mesh"
+}
+
+pdxmesh = {
 	name = "wendi_01_mesh"
 	file = "hm_prophet.mesh"
 	scale = 0.8
@@ -2085,6 +2229,24 @@ pdxmesh = {
 entity = {
 	name = "wendi_01_entity"
 	pdxmesh = "wendi_01_mesh"
+}
+
+pdxmesh = {
+	name = "woyanisha_01_mesh"
+	file = "hm_prophet.mesh"
+	scale = 0.8
+	meshsettings = {
+		name = "prophet_shieldShape"
+		index = 0
+		texture_diffuse = "woyanisha_01_diffuse.dds"
+		texture_specular = "woyanisha_01_diffuse.dds"
+		shader = "portrait_attachment_alpha_to_coverage"
+		shader_file = "gfx/hmportrait.shader"
+	}
+}
+entity = {
+	name = "woyanisha_01_entity"
+	pdxmesh = "woyanisha_01_mesh"
 }
 
 pdxmesh = {
