@@ -1509,12 +1509,12 @@ DvT_aleiqinuo_02_trait = {
 		global_integration_speed_modifier = 0.1 # 0.2 for single
 	}
 }
-DvT_anna_01_trait = {
+DvT_anastasya_01_trait = {
 	category = cabinet
 	allow = {
 		DvT_2D_portrait_trigger = yes
 	}
-	modifier = { # TODO
+	modifier = {
 		country_cabinet_efficiency = 0.2
 	}
 }
@@ -1618,7 +1618,7 @@ DvT_sangduonie_01_trait = {
 	allow = {
 		DvT_2D_portrait_trigger = yes
 	}
-	modifier = { # TODO
+	modifier = {
 		country_cabinet_efficiency = 0.2
 	}
 }
@@ -1704,5 +1704,75 @@ DvT_skirk_01_trait = {
 	modifier = {
 		army_artillery_power = 0.15
 		army_cavalry_power = 0.15
+	}
+}
+
+DvT_aluoxia_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_aodaita_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_woyanisha_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_weisina_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_walieli_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_mitiya_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_danika_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
 	}
 }

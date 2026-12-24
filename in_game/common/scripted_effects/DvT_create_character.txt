@@ -2151,6 +2151,159 @@ DvT_create_character_skirk = {
         ability_level = 90
     }
 }
+DvT_create_character_sangduonie = {
+	DvT_create_character = {
+        code = sangduonie
+        nameF = nameF_Marionette
+        nameL = nameL_Guillotin
+        religion = Cryo_Worship
+        culture = experimental_design_culture
+        age = 24 # 400
+        # birth_day = 
+        # birth_place =
+        element = cryo
+        belong = Snezhnaya
+        female_bool = yes
+        ability_level = 90
+    }
+}
+
+DvT_create_character_aluoxia = {
+	DvT_create_character = {
+        code = aluoxia
+        nameF = nameF_Alyosha
+        nameL = nameL_Huntsman
+        religion = Cryo_Worship
+        culture = sretomorozsk_culture
+        age = 16
+        # birth_day = 
+        # birth_place =
+        element = electro
+        belong = Snezhnaya
+        female_bool = no
+        ability_level = 85
+    }
+}
+
+DvT_create_character_aodaita = {
+	DvT_create_character = {
+        code = aodaita
+        nameF = nameF_Odette
+        nameL = nameL_Spessiva
+        religion = Cryo_Worship
+        culture = snezhnaya_culture
+        age = 16
+        # birth_day = 
+        # birth_place =
+        element = cryo
+        belong = Snezhnaya
+        female_bool = yes
+        ability_level = 90
+    }
+}
+
+DvT_create_character_woyanisha = {
+	DvT_create_character = {
+        code = woyanisha
+        nameF = nameF_Vodyanitsa
+        nameL = nameL_Korolevskiy
+        religion = Cryo_Worship
+        culture = fairy_culture
+        age = 24 # 500
+        # birth_day = 
+        # birth_place =
+        element = hydro
+        belong = Snezhnaya
+        female_bool = yes
+        ability_level = 90
+    }
+}
+
+DvT_create_character_weisina = {
+	DvT_create_character = {
+        code = weisina
+        nameF = nameF_Vesna
+        nameL = nameL_Strivozha
+        religion = Cryo_Worship
+        culture = fairy_culture
+        age = 20
+        # birth_day = 
+        # birth_place =
+        element = anemo
+        belong = Snezhnaya
+        female_bool = yes
+        ability_level = 90
+    }
+}
+
+DvT_create_character_walieli = {
+	DvT_create_character = {
+        code = walieli
+        nameF = nameF_Valeriy.nameF_Ivanovich
+        nameL = nameL_Denisov
+        religion = Cryo_Worship
+        culture = snezhnaya_culture
+        age = 20
+        # birth_day = 
+        # birth_place =
+        element = electro
+        belong = Snezhnaya
+        female_bool = no
+        ability_level = 85
+    }
+}
+
+DvT_create_character_mitiya = {
+	DvT_create_character = {
+        code = mitiya
+        nameF = nameF_Mitya
+        nameL = nameL_Mendeleev
+        religion = Cryo_Worship
+        culture = teplo_oasis_culture
+        age = 16
+        # birth_day = 
+        # birth_place =
+        element = electro
+        belong = Snezhnaya
+        female_bool = no
+        ability_level = 90
+    }
+}
+
+DvT_create_character_anastasya = {
+	DvT_create_character = {
+        code = anastasya
+        nameF = nameF_Anastasya.nameF_Feodorovna
+        nameL = nameL_Snezhnaya
+        religion = Cryo_Worship
+        culture = snezhnaya_culture
+        age = 24 # 6000
+        # birth_day = 
+        # birth_place =
+        element = cryo
+        belong = Snezhnaya
+        female_bool = yes
+        ability_level = 95
+    }
+}
+
+DvT_create_character_danika = {
+	DvT_create_character = {
+        code = danika
+        nameF = nameF_Danica
+        nameL = nameL_Postelnitskaya
+        religion = Cryo_Worship
+        culture = morepesok_culture
+        age = 20
+        # birth_day = 
+        # birth_place =
+        element = electro
+        belong = Snezhnaya
+        female_bool = yes
+        ability_level = 90
+    }
+}
+
 # 随机抽取
 DvT_create_character_random = {
     custom_tooltip = {
@@ -2740,6 +2893,42 @@ DvT_create_character_random = {
                 trigger = { NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_skirk_01_trait_leader } } }
                 DvT_create_character_skirk = yes
                 #modifier = { factor = { value = 0.5 always = yes } }
+            }
+            1 = {
+                trigger = { NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_sangduonie_01_trait_leader } } }
+                DvT_create_character_sangduonie = yes
+            }
+            1 = {
+                trigger = { NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_aluoxia_01_trait_leader } } }
+                DvT_create_character_aluoxia = yes
+            }
+            1 = {
+                trigger = { NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_aodaita_01_trait_leader } } }
+                DvT_create_character_aodaita = yes
+            }
+            1 = {
+                trigger = { NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_woyanisha_01_trait_leader } } }
+                DvT_create_character_woyanisha = yes
+            }
+            1 = {
+                trigger = { NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_weisina_01_trait_leader } } }
+                DvT_create_character_weisina = yes
+            }
+            1 = {
+                trigger = { NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_walieli_01_trait_leader } } }
+                DvT_create_character_walieli = yes
+            }
+            1 = {
+                trigger = { NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_mitiya_01_trait_leader } } }
+                DvT_create_character_mitiya = yes
+            }
+            1 = {
+                trigger = { NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_anastasya_01_trait_leader } } }
+                DvT_create_character_anastasya = yes
+            }
+            1 = {
+                trigger = { NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_danika_01_trait_leader } } }
+                DvT_create_character_danika = yes
             }
         }
     }

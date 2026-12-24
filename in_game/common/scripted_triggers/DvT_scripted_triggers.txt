@@ -79,7 +79,7 @@ DvT_is_Hydro_Archon = { custom_tooltip = { text = DvT_is_Hydro_Archon_text has_t
 DvT_is_Hydro_Sovereign = { custom_tooltip = { text = DvT_is_Hydro_Sovereign_text has_trait = DvT_nawei_01_trait_leader } }
 DvT_is_Pyro_Archon = { custom_tooltip = { text = DvT_is_Pyro_Archon_text has_trait = DvT_maweika_01_trait_leader } }
 DvT_is_Luno_Godness = { custom_tooltip = { text = DvT_is_Luno_Godness_text has_trait = DvT_columbina_01_trait_leader } }
-DvT_is_Cryo_Archon = { custom_tooltip = { text = DvT_is_Cryo_Archon_text has_trait = DvT_anna_01_trait_leader } }
+DvT_is_Cryo_Archon = { custom_tooltip = { text = DvT_is_Cryo_Archon_text has_trait = DvT_anastasya_01_trait_leader } }
 DvT_is_Other_Archon = { custom_tooltip = { text = DvT_is_Other_Archon_text OR = { has_trait = DvT_kong_01_trait_leader has_trait = DvT_ying_01_trait_leader } } }
 DvT_exist_character = {
     custom_tooltip = {
@@ -202,6 +202,15 @@ DvT_exist_character = {
             NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_nike_01_trait_leader } }
             NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_yeluoya_01_trait_leader } }
             NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_zibai_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_sangduonie_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_aluoxia_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_aodaita_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_woyanisha_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_weisina_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_walieli_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_mitiya_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_anastasya_01_trait_leader } }
+            NOT = { any_in_global_list = { variable = DvT_characters_created_list has_trait = DvT_danika_01_trait_leader } }
         }
     }
 }
