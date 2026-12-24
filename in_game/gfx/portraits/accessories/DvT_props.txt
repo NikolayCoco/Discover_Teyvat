@@ -106,7 +106,6 @@ qin_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "qin
 qin_02 = { entity = { required_tags = "" shared_pose_entity = head entity = "qin_02_entity" } }
 qiqi_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "qiqi_01_entity" } }
 ruixi_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "ruixi_01_entity" } }
-sagnduonie_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "sagnduonie_01_entity" } }
 sainuo_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "sainuo_01_entity" } }
 saisuosi_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "saisuosi_01_entity" } }
 sangduonie_01 = { entity = { required_tags = "" shared_pose_entity = head entity = "sangduonie_01_entity" } }

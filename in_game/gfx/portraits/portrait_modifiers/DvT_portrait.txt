@@ -1946,24 +1946,6 @@
 			}
 		}
 	}
-	sagnduonie_01 = {
-		dna_modifiers = {
-			accessory = {
-				mode = replace
-				gene = DvTprops_1
-				template = sagnduonie_01
-				value = 0.5
-			}
-		}
-		weight = {
-			base = 0
-			modifier = {
-				add = 255
-				DvT_2D_portrait_trigger = yes
-				has_trait = DvT_sagnduonie_01_trait
-			}
-		}
-	}
 	sainuo_01 = {
 		dna_modifiers = {
 			accessory = {
