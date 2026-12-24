@@ -17,7 +17,7 @@ texticon = {
 	}
 }
 texticon = {
-	icon = WelkinMoon
+	icon = WelkinMoonCard
 	iconsize = {
 		texture = "gfx/interface/icons/international_organizations/DvT_Welkin_Moon.dds"
 		size = { 16 16 }
