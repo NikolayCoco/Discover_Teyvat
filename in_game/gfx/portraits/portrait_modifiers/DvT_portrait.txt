@@ -1856,12 +1856,12 @@
 			}
 		}
 	}
-	sagnduonie_01 = {
+	sangduonie_01 = {
 		dna_modifiers = {
 			accessory = {
 				mode = replace
 				gene = DvTprops_1
-				template = sagnduonie_01
+				template = sangduonie_01
 				value = 0.5
 			}
 		}
@@ -1870,7 +1870,7 @@
 			modifier = {
 				add = 255
 				DvT_2D_portrait_trigger = yes
-				has_trait = DvT_sagnduonie_01_trait
+				has_trait = DvT_sangduonie_01_trait
 			}
 		}
 	}

@@ -1033,9 +1033,9 @@
 			adolescent_girl = male
 			infant = male
 		}
-		sagnduonie_01 = {
+		sangduonie_01 = {
 			index = 104
-			male = { 1 = sagnduonie_01 }
+			male = { 1 = sangduonie_01 }
 			female = male
 			boy = male
 			girl = male

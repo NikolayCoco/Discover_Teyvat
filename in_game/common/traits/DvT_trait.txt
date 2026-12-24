@@ -1613,7 +1613,7 @@ DvT_nike_01_trait = {
 		global_population_growth = 0.0002
 	}
 }
-DvT_sagnduonie_01_trait = {
+DvT_sangduonie_01_trait = {
 	category = cabinet
 	allow = {
 		DvT_2D_portrait_trigger = yes
