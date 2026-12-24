@@ -71,6 +71,88 @@ DvT_all_trait = {
 		character_cabinet_efficiency = 0.01
 	}
 }
+# 虚狩特质（七神 / 水龙王 / 月神；修正为对应普通元素特质的两倍）
+DvT_windtrace_trait = {
+	category = ruler
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = { # TODO
+		character_cabinet_efficiency = 0.02
+	}
+}
+DvT_planetbefall_trait = {
+	category = ruler
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = { # TODO
+		character_cabinet_efficiency = 0.02
+	}
+}
+DvT_light_trait = {
+	category = ruler
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = { # TODO
+		character_cabinet_efficiency = 0.02
+	}
+}
+DvT_wisdomvine_trait = {
+	category = ruler
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = { # TODO
+		character_cabinet_efficiency = 0.02
+	}
+}
+DvT_vaguelette_trait = {
+	category = ruler
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = { # TODO
+		character_cabinet_efficiency = 0.02
+	}
+}
+DvT_sourcewater_trait = {
+	category = ruler
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = { # TODO
+		character_cabinet_efficiency = 0.02
+	}
+}
+DvT_solflare_trait = {
+	category = ruler
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = { # TODO
+		character_cabinet_efficiency = 0.02
+	}
+}
+DvT_welkinmoon_trait = {
+	category = ruler
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = { # TODO
+		character_cabinet_efficiency = 0.02
+	}
+}
+DvT_palestar_trait = {
+	category = ruler
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = { # TODO
+		character_cabinet_efficiency = 0.02
+	}
+}
 # 国家特质
 DvT_Mondstadt_trait = {
 	category = ruler
