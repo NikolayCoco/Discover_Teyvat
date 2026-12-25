@@ -8,6 +8,96 @@ DvT_character_events.1 = {
 	desc = {
 		first_valid = {					# Will select the first triggered_desc that
  								# fulfills the trigger
+			triggered_desc = {
+				desc = DvT_character_events.1.desc_special_windtrace
+				trigger = {
+					scope:target_character = {
+						age_in_years >= 16
+						has_trait = DvT_windtrace_trait
+					}
+				}
+			}
+			triggered_desc = {
+				desc = DvT_character_events.1.desc_special_planetbefall
+				trigger = {
+					scope:target_character = {
+						age_in_years >= 16
+						has_trait = DvT_planetbefall_trait
+					}
+				}
+			}
+			triggered_desc = {
+				desc = DvT_character_events.1.desc_special_light
+				trigger = {
+					scope:target_character = {
+						age_in_years >= 16
+						has_trait = DvT_light_trait
+					}
+				}
+			}
+			triggered_desc = {
+				desc = DvT_character_events.1.desc_special_wisdomvine
+				trigger = {
+					scope:target_character = {
+						age_in_years >= 16
+						has_trait = DvT_wisdomvine_trait
+					}
+				}
+			}
+			triggered_desc = {
+				desc = DvT_character_events.1.desc_special_vaguelette
+				trigger = {
+					scope:target_character = {
+						age_in_years >= 16
+						has_trait = DvT_vaguelette_trait
+					}
+				}
+			}
+			triggered_desc = {
+				desc = DvT_character_events.1.desc_special_sourcewater
+				trigger = {
+					scope:target_character = {
+						age_in_years >= 16
+						has_trait = DvT_sourcewater_trait
+					}
+				}
+			}
+			triggered_desc = {
+				desc = DvT_character_events.1.desc_special_solflare
+				trigger = {
+					scope:target_character = {
+						age_in_years >= 16
+						has_trait = DvT_solflare_trait
+					}
+				}
+			}
+			triggered_desc = {
+				desc = DvT_character_events.1.desc_special_welkinmoon
+				trigger = {
+					scope:target_character = {
+						age_in_years >= 16
+						has_trait = DvT_welkinmoon_trait
+					}
+				}
+			}
+			triggered_desc = {
+				desc = DvT_character_events.1.desc_special_palestar
+				trigger = {
+					scope:target_character = {
+						age_in_years >= 16
+						has_trait = DvT_palestar_trait
+					}
+				}
+			}
+			triggered_desc = {
+				desc = DvT_character_events.1.desc_special_lightrealm
+				trigger = {
+					scope:target_character = {
+						age_in_years >= 16
+						has_trait = DvT_all_trait
+					}
+				}
+			}
  			triggered_desc = {
  				desc = 	DvT_character_events.1.desc	# Localisation key for this triggered_desc
  				trigger = {			# Requirements for this triggered_desc
