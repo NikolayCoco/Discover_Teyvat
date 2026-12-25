@@ -27,6 +27,13 @@ p社目前存在修正“永生”不生效的问题，因此长生种们的年�
 [hr][/hr]
 目前处于测试阶段，未来或许会添加新的局势、进步树或更多内容。
 
+12月24日更新v1.1
+[olist]
+    [*]更新了新角色和新的至冬文化。
+    [*]为七神等重要角色添加了特殊元素力特质。
+    [*]对建筑【冒险家协会】进行了平衡性调整。
+[/olist]
+
 8月07日更新v1.0
 [olist]
     [*]添加了原神特殊附庸【原神领】。
@@ -124,6 +131,13 @@ There is a bug from Paradox that modifier "immortal" are not taking effect, so t
 
 [hr][/hr]
 Currently in the testing phase. New situations, advances trees, or more content may be added in the future.
+
+Update to v1.1 - Dec 24
+[olist]
+    [*]Added new characters and a new Snezhnayan culture.
+    [*]Added special Elemental Power traits for the Seven Archons and other important characters.
+    [*]Rebalanced the Adventurers' Guild building.
+[/olist]
 
 Update to v1.0 - Aug 7
 [olist]
