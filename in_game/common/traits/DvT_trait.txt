@@ -1704,6 +1704,80 @@ DvT_sangduonie_01_trait = {
 		country_cabinet_efficiency = 0.2
 	}
 }
+########________至冬________################________至冬________################________至冬________########
+########________至冬________################________至冬________################________至冬________########
+########________至冬________################________至冬________################________至冬________########
+########________至冬________################________至冬________################________至冬________########
+########________至冬________################________至冬________################________至冬________########
+DvT_aluoxia_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_aodaita_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_woyanisha_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_weisina_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_walieli_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_mitiya_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
+
+DvT_danika_01_trait = {
+	category = cabinet
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		country_cabinet_efficiency = 0.2
+	}
+}
 ########________异界________################________异界________################________异界________########
 ########________异界________################________异界________################________异界________########
 ########________异界________################________异界________################________异界________########
@@ -1789,72 +1863,3 @@ DvT_skirk_01_trait = {
 	}
 }
 
-DvT_aluoxia_01_trait = {
-	category = cabinet
-	allow = {
-		DvT_2D_portrait_trigger = yes
-	}
-	modifier = {
-		country_cabinet_efficiency = 0.2
-	}
-}
-
-DvT_aodaita_01_trait = {
-	category = cabinet
-	allow = {
-		DvT_2D_portrait_trigger = yes
-	}
-	modifier = {
-		country_cabinet_efficiency = 0.2
-	}
-}
-
-DvT_woyanisha_01_trait = {
-	category = cabinet
-	allow = {
-		DvT_2D_portrait_trigger = yes
-	}
-	modifier = {
-		country_cabinet_efficiency = 0.2
-	}
-}
-
-DvT_weisina_01_trait = {
-	category = cabinet
-	allow = {
-		DvT_2D_portrait_trigger = yes
-	}
-	modifier = {
-		country_cabinet_efficiency = 0.2
-	}
-}
-
-DvT_walieli_01_trait = {
-	category = cabinet
-	allow = {
-		DvT_2D_portrait_trigger = yes
-	}
-	modifier = {
-		country_cabinet_efficiency = 0.2
-	}
-}
-
-DvT_mitiya_01_trait = {
-	category = cabinet
-	allow = {
-		DvT_2D_portrait_trigger = yes
-	}
-	modifier = {
-		country_cabinet_efficiency = 0.2
-	}
-}
-
-DvT_danika_01_trait = {
-	category = cabinet
-	allow = {
-		DvT_2D_portrait_trigger = yes
-	}
-	modifier = {
-		country_cabinet_efficiency = 0.2
-	}
-}

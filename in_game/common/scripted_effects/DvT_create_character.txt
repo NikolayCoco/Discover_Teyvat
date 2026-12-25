@@ -2078,79 +2078,6 @@ DvT_create_character_nike = {
         ability_level = 90
     }
 }
-########________异界________################________异界________################________异界________########
-########________异界________################________异界________################________异界________########
-########________异界________################________异界________################________异界________########
-########________异界________################________异界________################________异界________########
-########________异界________################________异界________################________异界________########
-DvT_create_character_kong = {
-	DvT_create_character = {
-        code = kong
-        nameF = nameF_Aether
-        nameL = nameL_Traveler
-        religion = Other_Worship
-        culture = traveller_culture
-        age = 24 # 10000
-        immortal = yes
-        # birth_day = 
-        # birth_place =
-        element = all
-        belong = Other
-        female_bool = no
-        ability_level = 100
-    }
-}
-DvT_create_character_ying = {
-	DvT_create_character = {
-        code = ying
-        nameF = nameF_Lumine
-        nameL = nameL_Traveler
-        religion = Other_Worship
-        culture = traveller_culture
-        age = 24 # 10000
-        immortal = yes
-        # birth_day = 
-        # birth_place =
-        element = all
-        belong = Other
-        female_bool = yes
-        ability_level = 100
-    }
-}
-DvT_create_character_ailuoyi = {
-	DvT_create_character = {
-        code = ailuoyi
-        nameF = nameF_Aloy
-        nameL = nameL_Nora
-        religion = Other_Worship
-        culture = nora_culture
-        age = 20
-        immortal = no
-        # birth_day = 4.4
-        # birth_place =
-        element = cryo
-        belong = Other
-        female_bool = yes
-        ability_level = 90
-    }
-}
-DvT_create_character_skirk = {
-	DvT_create_character = {
-        code = skirk
-        nameF = nameF_Skirk
-        nameL = nameL_Calamity
-        religion = Other_Worship
-        culture = calamity_culture
-        age = 24 # 450
-        immortal = yes
-        # birth_day = 11.5
-        # birth_place =
-        element = cryo
-        belong = Other
-        female_bool = yes
-        ability_level = 90
-    }
-}
 DvT_create_character_sangduonie = {
 	DvT_create_character = {
         code = sangduonie
@@ -2167,7 +2094,11 @@ DvT_create_character_sangduonie = {
         ability_level = 90
     }
 }
-
+########________至冬________################________至冬________################________至冬________########
+########________至冬________################________至冬________################________至冬________########
+########________至冬________################________至冬________################________至冬________########
+########________至冬________################________至冬________################________至冬________########
+########________至冬________################________至冬________################________至冬________########
 DvT_create_character_aluoxia = {
 	DvT_create_character = {
         code = aluoxia
@@ -2299,6 +2230,79 @@ DvT_create_character_danika = {
         # birth_place =
         element = electro
         belong = Snezhnaya
+        female_bool = yes
+        ability_level = 90
+    }
+}
+########________异界________################________异界________################________异界________########
+########________异界________################________异界________################________异界________########
+########________异界________################________异界________################________异界________########
+########________异界________################________异界________################________异界________########
+########________异界________################________异界________################________异界________########
+DvT_create_character_kong = {
+	DvT_create_character = {
+        code = kong
+        nameF = nameF_Aether
+        nameL = nameL_Traveler
+        religion = Other_Worship
+        culture = traveller_culture
+        age = 24 # 10000
+        immortal = yes
+        # birth_day = 
+        # birth_place =
+        element = all
+        belong = Other
+        female_bool = no
+        ability_level = 100
+    }
+}
+DvT_create_character_ying = {
+	DvT_create_character = {
+        code = ying
+        nameF = nameF_Lumine
+        nameL = nameL_Traveler
+        religion = Other_Worship
+        culture = traveller_culture
+        age = 24 # 10000
+        immortal = yes
+        # birth_day = 
+        # birth_place =
+        element = all
+        belong = Other
+        female_bool = yes
+        ability_level = 100
+    }
+}
+DvT_create_character_ailuoyi = {
+	DvT_create_character = {
+        code = ailuoyi
+        nameF = nameF_Aloy
+        nameL = nameL_Nora
+        religion = Other_Worship
+        culture = nora_culture
+        age = 20
+        immortal = no
+        # birth_day = 4.4
+        # birth_place =
+        element = cryo
+        belong = Other
+        female_bool = yes
+        ability_level = 90
+    }
+}
+DvT_create_character_skirk = {
+	DvT_create_character = {
+        code = skirk
+        nameF = nameF_Skirk
+        nameL = nameL_Calamity
+        religion = Other_Worship
+        culture = calamity_culture
+        age = 24 # 450
+        immortal = yes
+        # birth_day = 11.5
+        # birth_place =
+        element = cryo
+        belong = Other
         female_bool = yes
         ability_level = 90
     }
