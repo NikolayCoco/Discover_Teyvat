@@ -2086,6 +2086,7 @@ DvT_create_character_sangduonie = {
         religion = Cryo_Worship
         culture = experimental_design_culture
         age = 24 # 400
+        immortal = yes
         # birth_day = 
         # birth_place =
         element = cryo
@@ -2107,6 +2108,7 @@ DvT_create_character_aluoxia = {
         religion = Cryo_Worship
         culture = sretomorozsk_culture
         age = 16
+        immortal = no
         # birth_day = 
         # birth_place =
         element = electro
@@ -2115,7 +2117,6 @@ DvT_create_character_aluoxia = {
         ability_level = 85
     }
 }
-
 DvT_create_character_aodaita = {
 	DvT_create_character = {
         code = aodaita
@@ -2124,6 +2125,7 @@ DvT_create_character_aodaita = {
         religion = Cryo_Worship
         culture = snezhnaya_culture
         age = 16
+        immortal = no
         # birth_day = 
         # birth_place =
         element = cryo
@@ -2132,7 +2134,6 @@ DvT_create_character_aodaita = {
         ability_level = 90
     }
 }
-
 DvT_create_character_woyanisha = {
 	DvT_create_character = {
         code = woyanisha
@@ -2141,6 +2142,7 @@ DvT_create_character_woyanisha = {
         religion = Cryo_Worship
         culture = fairy_culture
         age = 24 # 500
+        immortal = yes
         # birth_day = 
         # birth_place =
         element = hydro
@@ -2149,7 +2151,6 @@ DvT_create_character_woyanisha = {
         ability_level = 90
     }
 }
-
 DvT_create_character_weisina = {
 	DvT_create_character = {
         code = weisina
@@ -2158,6 +2159,7 @@ DvT_create_character_weisina = {
         religion = Cryo_Worship
         culture = fairy_culture
         age = 20
+        immortal = no
         # birth_day = 
         # birth_place =
         element = anemo
@@ -2166,7 +2168,6 @@ DvT_create_character_weisina = {
         ability_level = 90
     }
 }
-
 DvT_create_character_walieli = {
 	DvT_create_character = {
         code = walieli
@@ -2175,6 +2176,7 @@ DvT_create_character_walieli = {
         religion = Cryo_Worship
         culture = snezhnaya_culture
         age = 20
+        immortal = no
         # birth_day = 
         # birth_place =
         element = electro
@@ -2183,7 +2185,6 @@ DvT_create_character_walieli = {
         ability_level = 85
     }
 }
-
 DvT_create_character_mitiya = {
 	DvT_create_character = {
         code = mitiya
@@ -2192,6 +2193,7 @@ DvT_create_character_mitiya = {
         religion = Cryo_Worship
         culture = teplo_oasis_culture
         age = 16
+        immortal = no
         # birth_day = 
         # birth_place =
         element = electro
@@ -2200,7 +2202,6 @@ DvT_create_character_mitiya = {
         ability_level = 90
     }
 }
-
 DvT_create_character_anastasya = {
 	DvT_create_character = {
         code = anastasya
@@ -2209,6 +2210,7 @@ DvT_create_character_anastasya = {
         religion = Cryo_Worship
         culture = snezhnaya_culture
         age = 24 # 6000
+        immortal = yes
         # birth_day = 
         # birth_place =
         element = palestar
@@ -2217,7 +2219,6 @@ DvT_create_character_anastasya = {
         ability_level = 95
     }
 }
-
 DvT_create_character_danika = {
 	DvT_create_character = {
         code = danika
