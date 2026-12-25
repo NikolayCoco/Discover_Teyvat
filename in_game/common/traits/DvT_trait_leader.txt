@@ -1007,15 +1007,6 @@ DvT_aleiqinuo_01_trait_leader = {
 		army_artillery_power = 0.1
 	}
 }
-DvT_anastasya_01_trait_leader = {
-	category = general
-	allow = {
-		DvT_2D_portrait_trigger = yes
-	}
-	modifier = {
-		land_morale_modifier = 0.1
-	}
-}
 ########________挪德卡莱________################________挪德卡莱________################________挪德卡莱________########
 ########________挪德卡莱________################________挪德卡莱________################________挪德卡莱________########
 ########________挪德卡莱________################________挪德卡莱________################________挪德卡莱________########
@@ -1136,7 +1127,6 @@ DvT_aluoxia_01_trait_leader = {
 		land_morale_modifier = 0.1
 	}
 }
-
 DvT_aodaita_01_trait_leader = {
 	category = general
 	allow = {
@@ -1146,7 +1136,6 @@ DvT_aodaita_01_trait_leader = {
 		land_morale_modifier = 0.1
 	}
 }
-
 DvT_woyanisha_01_trait_leader = {
 	category = general
 	allow = {
@@ -1156,7 +1145,6 @@ DvT_woyanisha_01_trait_leader = {
 		land_morale_modifier = 0.1
 	}
 }
-
 DvT_weisina_01_trait_leader = {
 	category = general
 	allow = {
@@ -1166,7 +1154,6 @@ DvT_weisina_01_trait_leader = {
 		land_morale_modifier = 0.1
 	}
 }
-
 DvT_walieli_01_trait_leader = {
 	category = general
 	allow = {
@@ -1176,7 +1163,6 @@ DvT_walieli_01_trait_leader = {
 		land_morale_modifier = 0.1
 	}
 }
-
 DvT_mitiya_01_trait_leader = {
 	category = general
 	allow = {
@@ -1186,7 +1172,15 @@ DvT_mitiya_01_trait_leader = {
 		land_morale_modifier = 0.1
 	}
 }
-
+DvT_anastasya_01_trait_leader = {
+	category = general
+	allow = {
+		DvT_2D_portrait_trigger = yes
+	}
+	modifier = {
+		land_morale_modifier = 0.1
+	}
+}
 DvT_danika_01_trait_leader = {
 	category = general
 	allow = {
